@@ -11,7 +11,7 @@ This is what is used for patching assembly code into the game itself.
 The current unofficial modding framework
 * https://github.com/BattletechModders/ModTek
 
-## C# ("CSharp")
+## C# (C-Sharp)
 - https://channel9.msdn.com/Series/CSharp-Fundamentals-for-Absolute-Beginners
 - https://www.youtube.com/channel/UCmtyQOKKmrMVaKuRXz02jbQ
 - https://www.youtube.com/channel/UCYbK_tjZ2OrIZFBvU6CCMiA
