@@ -9,3 +9,8 @@ All design data from publicly released DLC.
 
 ## Battletech Modders Collective
 - https://github.com/BattletechModders
+
+## Guides
+Creating flashpoints:
+- https://forum.paradoxplaza.com/forum/index.php?threads/flashpoint-authors-guide.1153590/
+- https://docs.google.com/spreadsheets/d/1utF2ZgvomILAKWSA8GR1gNFcQc1t98nwNY-Gs-kWpT8
