@@ -10,3 +10,19 @@ This is what is used for patching assembly code into the game itself.
 ## ModTek
 The current unofficial modding framework
 * https://github.com/BattletechModders/ModTek
+
+## Json Tools
+### JSON File Validator
+* https://jsonlint.com/
+
+### JSONPath Help
+* https://goessner.net/articles/JsonPath/
+
+### JSONPath Validator
+* http://jsonpath.com/
+
+### JSONPath Finder
+For checking advanced JSONPath statements.
+Paste your whole JSON in the blue box on the left, and your JSONPath statement on top.
+The right box will display what your JSONPath statement has found.
+* http://jsonpathfinder.com/
